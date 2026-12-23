@@ -1,0 +1,1 @@
+**Important research finding:** Ultralytics YOLO's AGPL-3.0 licensing can affect a closed-source commercial product, so don't finalize it without checking the licensing option. Also, YOLO detects faces; it does not replace a dedicated liveness system
